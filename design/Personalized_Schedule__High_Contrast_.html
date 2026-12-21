@@ -1,0 +1,643 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Personalized Schedule (High Contrast) — Blue Palms Village at Fletcher</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="6fa60976af817648===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#10432F',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#2B5B45',
+        'light-on-primary-container': '#9ED1B5',
+        'light-secondary': '#A23E18',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFDBCF',
+        'light-on-secondary-container': '#5C1900',
+        'light-tertiary': '#5D2D2E',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFDAD9',
+        'light-on-tertiary-container': '#360E10',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FBF9F5',
+        'light-on-background': '#1B1C1A',
+        'light-surface': '#FBF9F5',
+        'light-surface-dim': '#DBDAD6',
+        'light-surface-bright': '#FBF9F5',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F5F3EF',
+        'light-surface-container': '#EFEEEA',
+        'light-surface-container-high': '#EAE8E4',
+        'light-surface-container-highest': '#E4E2DE',
+        'light-on-surface': '#1B1C1A',
+        'light-surface-variant': '#DCE5DD',
+        'light-on-surface-variant': '#414943',
+        'light-outline': '#717973',
+        'light-outline-variant': '#C0C9C1',
+        'light-inverse-surface': '#30312E',
+        'light-inverse-on-surface': '#F2F0ED',
+        'light-inverse-primary': '#9FD2B6',
+        'dark-primary': '#9FD2B6',
+        'dark-on-primary': '#013825',
+        'dark-primary-container': '#2B5B45',
+        'dark-on-primary-container': '#9ED1B5',
+        'dark-secondary': '#FFB59C',
+        'dark-on-secondary': '#5C1900',
+        'dark-secondary-container': '#852A03',
+        'dark-on-secondary-container': '#FFA080',
+        'dark-tertiary': '#FCB4B4',
+        'dark-on-tertiary': '#502224',
+        'dark-tertiary-container': '#784344',
+        'dark-on-tertiary-container': '#FBB3B3',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#131412',
+        'dark-on-background': '#E4E2DE',
+        'dark-surface': '#131412',
+        'dark-surface-dim': '#131412',
+        'dark-surface-bright': '#393937',
+        'dark-surface-container-lowest': '#0E0E0C',
+        'dark-surface-container-low': '#1B1C1A',
+        'dark-surface-container': '#1F201E',
+        'dark-surface-container-high': '#2A2A28',
+        'dark-surface-container-highest': '#343532',
+        'dark-on-surface': '#E4E2DE',
+        'dark-surface-variant': '#414943',
+        'dark-on-surface-variant': '#C0C9C1',
+        'dark-outline': '#8A938C',
+        'dark-outline-variant': '#414943',
+        'dark-inverse-surface': '#E4E2DE',
+        'dark-inverse-on-surface': '#30312E',
+        'dark-inverse-primary': '#386851',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Atkinson Hyperlegible"', 'sans-serif'],
+        'headline': ['"Atkinson Hyperlegible"', 'sans-serif'],
+        'title': ['"Atkinson Hyperlegible"', 'sans-serif'],
+        'body': ['"Cabin"', 'sans-serif'],
+        'label': ['"Cabin"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.15px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['17px', { lineHeight: '25px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.15px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cabin:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-dark-surface text-light-on-primary antialiased">
+  <div class="min-h-screen max-w-md mx-auto bg-dark-surface flex flex-col">
+
+    <!-- Solid Forest Green High-Contrast Header -->
+    <header class="sticky top-0 z-20 bg-light-primary text-light-on-primary border-b-2 border-dark-primary px-page-margin py-gutter-lg flex items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-md min-w-0">
+        <!-- COMPONENT: button-icon -->
+        <a href="../monthly-activities-calendar-high-contrast/MonthlyActivitiesCalendarHighContrast.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Back to Monthly Activities Calendar" class="inline-flex items-center justify-center w-11 h-11 rounded-md bg-dark-surface-container-lowest text-light-on-primary border-2 border-dark-primary shrink-0 transition-colors duration-state-change ease-state-change hover:bg-dark-primary hover:text-dark-on-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-on-primary">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_back</span>
+        </a>
+        <div class="flex flex-col min-w-0">
+          <span class="font-label text-label-md font-bold text-dark-primary" data-design-text-token="label-md">Blue Palms Village at Fletcher</span>
+          <h1 class="font-headline text-headline-md font-bold text-light-on-primary" data-design-text-token="headline-md">Personalized Schedule</h1>
+        </div>
+      </div>
+      <span id="header-saved-badge" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-dark-surface-container-lowest text-light-on-primary border-2 border-dark-primary font-label text-label-md font-bold tabular-nums shrink-0">
+        <span class="material-symbols-outlined text-title-md text-dark-primary" aria-hidden="true" style="font-variation-settings: &#39;FILL&#39; 1;">bookmark</span>
+        <span id="header-saved-count" data-design-text-token="label-md">3</span>
+      </span>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-page-margin py-gutter-lg flex flex-col gap-gutter-lg pb-section">
+
+      <!-- Daily / Weekly View Switcher -->
+      <section aria-label="Schedule view mode" class="rounded-lg bg-dark-surface-container-lowest border-2 border-dark-outline p-gutter-sm grid grid-cols-2 gap-gutter-sm" role="tablist">
+        <!-- COMPONENT: chip-filter -->
+        <button id="mode-weekly-btn" data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" type="button" role="tab" aria-selected="true" class="inline-flex items-center justify-center gap-gutter-xs min-h-[48px] px-gutter-md py-gutter-xs rounded-md bg-dark-primary text-dark-on-primary border-2 border-light-on-primary font-label text-label-lg font-bold transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">date_range</span>
+          <span data-design-text-token="label-lg">Weekly View</span>
+        </button>
+        <!-- COMPONENT: chip-filter -->
+        <button id="mode-daily-btn" data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" type="button" role="tab" aria-selected="false" class="inline-flex items-center justify-center gap-gutter-xs min-h-[48px] px-gutter-md py-gutter-xs rounded-md bg-dark-surface-container-low text-light-on-primary border-2 border-dark-outline font-label text-label-lg font-bold transition-colors duration-state-change ease-state-change hover:border-dark-primary">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">today</span>
+          <span data-design-text-token="label-lg">Daily View</span>
+        </button>
+      </section>
+
+      <!-- Weekly Selector Bar (shown in Weekly View) -->
+      <section id="weekly-controls" aria-label="Select week in November 2026" class="flex flex-col gap-gutter-sm">
+        <div class="flex items-baseline justify-between gap-gutter-sm">
+          <span class="font-headline text-headline-md font-bold text-light-on-primary" data-design-text-token="headline-md">November 2026</span>
+          <span id="week-summary-count" class="font-label text-label-md font-bold text-dark-primary tabular-nums" data-design-text-token="label-md">2 saved this week</span>
+        </div>
+        <div class="grid grid-cols-2 gap-gutter-sm">
+          <button type="button" data-week="1" class="week-pill min-h-[52px] px-gutter-md py-gutter-sm rounded-md bg-dark-surface-container-lowest text-light-on-primary border-2 border-dark-outline font-headline text-title-lg font-bold transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="title-lg">Nov 1–7</span>
+          </button>
+          <button type="button" data-week="2" class="week-pill min-h-[52px] px-gutter-md py-gutter-sm rounded-md bg-dark-primary text-dark-on-primary border-2 border-light-on-primary font-headline text-title-lg font-bold transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="title-lg">Nov 8–14</span>
+          </button>
+          <button type="button" data-week="3" class="week-pill min-h-[52px] px-gutter-md py-gutter-sm rounded-md bg-dark-surface-container-lowest text-light-on-primary border-2 border-dark-outline font-headline text-title-lg font-bold transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="title-lg">Nov 15–21</span>
+          </button>
+          <button type="button" data-week="4" class="week-pill min-h-[52px] px-gutter-md py-gutter-sm rounded-md bg-dark-surface-container-lowest text-light-on-primary border-2 border-dark-outline font-headline text-title-lg font-bold transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="title-lg">Nov 22–30</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Daily Stepper Bar (shown in Daily View) -->
+      <section id="daily-controls" hidden aria-label="Select day in November 2026" class="rounded-lg bg-dark-surface-container-lowest border-2 border-dark-primary p-gutter-md flex items-center justify-between gap-gutter-sm">
+        <!-- COMPONENT: button-icon -->
+        <button id="prev-day-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Previous day" class="inline-flex items-center justify-center w-11 h-11 rounded-md bg-dark-surface-container-low text-light-on-primary border-2 border-dark-outline shrink-0 hover:border-dark-primary">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">chevron_left</span>
+        </button>
+        <div class="flex flex-col items-center text-center min-w-0">
+          <span id="daily-date-label" class="font-display text-display-lg-mobile font-bold text-light-on-primary" data-design-text-token="display-lg-mobile">Wednesday, Nov 11</span>
+          <span id="daily-count-label" class="font-label text-label-md font-bold text-dark-primary tabular-nums" data-design-text-token="label-md">2 saved activities</span>
+        </div>
+        <!-- COMPONENT: button-icon -->
+        <button id="next-day-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Next day" class="inline-flex items-center justify-center w-11 h-11 rounded-md bg-dark-surface-container-low text-light-on-primary border-2 border-dark-outline shrink-0 hover:border-dark-primary">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">chevron_right</span>
+        </button>
+      </section>
+
+      <!-- Undo Banner -->
+      <div id="undo-banner" hidden class="rounded-lg bg-dark-surface-container-lowest text-light-on-primary border-2 border-dark-secondary p-gutter-md flex items-center justify-between gap-gutter-md" role="status">
+        <span id="undo-message" class="font-body text-body-md font-bold" data-design-text-token="body-md">Removed activity</span>
+        <button id="undo-btn" type="button" class="inline-flex items-center justify-center min-h-[40px] px-gutter-md py-gutter-xs rounded-md bg-dark-primary text-dark-on-primary border-2 border-light-on-primary font-label text-label-md font-bold shrink-0">
+          <span data-design-text-token="label-md">Undo</span>
+        </button>
+      </div>
+
+      <!-- Schedule List Container -->
+      <section aria-label="Saved activities schedule" class="flex flex-col gap-gutter-lg">
+        <div id="schedule-list" class="flex flex-col gap-gutter-md"></div>
+
+        <!-- Empty State -->
+        <div id="empty-state" hidden class="rounded-lg bg-dark-surface-container-lowest border-2 border-dark-outline p-gutter-xl flex flex-col items-center text-center gap-gutter-md">
+          <span class="material-symbols-outlined text-display-lg-mobile text-dark-primary" aria-hidden="true">event_available</span>
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 id="empty-title" class="font-title text-title-lg font-bold text-light-on-primary" data-design-text-token="title-lg">No saved activities for this week</h2>
+            <p id="empty-body" class="font-body text-body-md font-semibold text-dark-on-surface text-pretty" data-design-text-token="body-md">
+              Try another week above, or browse the November calendar to save activities you want to attend.
+            </p>
+          </div>
+          <a href="../monthly-activities-calendar-high-contrast/MonthlyActivitiesCalendarHighContrast.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm min-h-[48px] px-gutter-lg py-gutter-sm rounded-md bg-dark-primary text-dark-on-primary border-2 border-light-on-primary font-label text-label-lg font-bold transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">calendar_month</span>
+            <span data-design-text-token="label-lg">Browse November Calendar</span>
+          </a>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Activity Details Modal -->
+    <div id="activity-details-modal" hidden class="fixed inset-0 z-30 bg-dark-surface-container-lowest/85 flex items-end sm:items-center justify-center p-page-margin" role="dialog" aria-modal="true" aria-labelledby="details-title">
+      <div class="w-full max-w-md rounded-xl bg-dark-surface-container-lowest border-2 border-dark-primary p-gutter-xl flex flex-col gap-gutter-lg">
+        <div class="flex items-start justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs min-w-0">
+            <div class="inline-flex items-center gap-gutter-xs text-dark-primary">
+              <span class="material-symbols-outlined text-title-lg shrink-0" aria-hidden="true">schedule</span>
+              <span id="details-datetime" class="font-headline text-title-lg font-bold tabular-nums" data-design-text-token="title-lg">Wed, Nov 11 · 11:00 AM</span>
+            </div>
+            <h2 id="details-title" class="font-display text-display-lg-mobile font-bold text-light-on-primary text-balance" data-design-text-token="display-lg-mobile">Activity Title</h2>
+          </div>
+          <!-- COMPONENT: button-secondary -->
+          <button id="close-details-btn" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" aria-label="Close activity details" class="inline-flex items-center justify-center gap-gutter-xs min-h-[44px] px-gutter-md py-gutter-xs rounded-md bg-dark-surface-container-low text-light-on-primary border-2 border-dark-outline font-label text-label-md font-bold shrink-0 hover:border-dark-primary">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+            <span data-design-text-token="label-md">Close</span>
+          </button>
+        </div>
+
+        <div class="rounded-lg bg-dark-surface-container-low border-2 border-dark-outline p-gutter-md flex items-start gap-gutter-md">
+          <div class="w-10 h-10 rounded-md bg-light-primary text-dark-primary border-2 border-dark-primary flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">location_on</span>
+          </div>
+          <div class="flex flex-col gap-gutter-xs min-w-0">
+            <span class="font-label text-label-sm font-bold uppercase tracking-wider text-dark-primary" data-design-text-token="label-sm">Location</span>
+            <span id="details-location" class="font-title text-title-md font-bold text-light-on-primary" data-design-text-token="title-md">Crystal Dining Room (CDR)</span>
+            <span id="details-host" class="font-body text-body-md font-semibold text-dark-on-surface" data-design-text-token="body-md">Blue Palms Village</span>
+          </div>
+        </div>
+
+        <p id="details-notes" class="font-body text-body-lg font-semibold text-light-on-primary text-pretty" data-design-text-token="body-lg">Activity description goes here.</p>
+
+        <div class="flex flex-col gap-gutter-sm pt-gutter-xs border-t-2 border-dark-outline-variant">
+          <!-- COMPONENT: button-secondary -->
+          <button id="details-remove-btn" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm min-h-[48px] px-gutter-lg py-gutter-sm rounded-md bg-dark-error-container text-light-on-primary border-2 border-dark-error font-label text-label-lg font-bold transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">bookmark_remove</span>
+            <span data-design-text-token="label-lg">Remove from Schedule</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    (function () {
+      const STORAGE_SAVED_KEY = 'bluepalms_nov2026_saved_ids';
+      const STORAGE_MANUAL_KEY = 'bluepalms_nov2026_manual_events';
+
+      const BASE_ACTIVITIES = [
+        { id: 'nov-1-church', day: 1, title: 'Trips To Church', time: '8:45 AM', location: 'Transportation Schedule', host: 'Blue Palms Transportation', notes: 'Please check the Transportation Schedule at the front desk.' },
+        { id: 'nov-1-mass', day: 1, title: 'Mass - Channel 16', time: '10:00 AM', location: 'Chapel (CH)', host: 'Chapel Broadcast', notes: 'Sunday Mass available in the Chapel or on Channel 16.' },
+        { id: 'nov-1-vespers', day: 1, title: 'Vespers with Pastor Freddie Fritz', time: '5:00 PM', location: 'Chapel (CH)', host: 'Pastor Freddie Fritz', notes: 'Evening vespers service in the Chapel.' },
+        { id: 'nov-2-flea', day: 2, title: 'Flea Market', time: '10:00 AM', location: '2nd Fl Btw B & C', host: 'Resident Bazaar', notes: 'Browse resident finds and treasures on the 2nd floor.' },
+        { id: 'nov-2-chair', day: 2, title: 'Chair Dancing w/ Gail', time: '2:00 PM', location: 'Exercise Room (E)', host: 'Led by Gail', notes: 'Upbeat seated movement and music.' },
+        { id: 'nov-2-bingo', day: 2, title: 'Penny BINGO', time: '2:00 PM', location: 'Crystal Dining Room (CDR)', host: 'Activities Team', notes: 'Bring your pennies for friendly afternoon rounds.' },
+        { id: 'nov-2-spero', day: 2, title: 'Entertainment with George Spero', time: '2:30 PM', location: 'Skylight Dining Room (SDR)', host: 'George Spero', notes: 'Live afternoon music in the Skylight Dining Room.' },
+        { id: 'nov-2-water', day: 2, title: 'Water Aerobics w/ Tony', time: '5:00 PM', location: 'Pool (P)', host: 'Led by Tony', notes: 'Low-impact pool workout.' },
+        { id: 'nov-3-bible', day: 3, title: 'Mission Hill Bible Study', time: '10:00 AM', location: 'Oasis (O)', host: 'Mission Hill Group', notes: 'Morning scripture study in the Oasis.' },
+        { id: 'nov-3-zumba', day: 3, title: 'Fitness - Chair Zumba', time: '10:00 AM', location: 'Exercise Room (E)', host: 'Fitness Team', notes: 'Rhythmic seated cardio session.' },
+        { id: 'nov-3-giftnook', day: 3, title: 'Gift Nook Open', time: '10:00 AM', location: 'Tower (T)', host: 'Volunteer Staff', notes: 'Stop by for cards, snacks, and gifts.' },
+        { id: 'nov-3-bridge', day: 3, title: 'Bridge', time: '1:00 PM', location: 'Crossroads', host: 'Bridge Club', notes: 'Afternoon card tables open to all players.' },
+        { id: 'nov-3-prayer', day: 3, title: 'Prayer & Support Group', time: '2:00 PM', location: 'Oasis (O)', host: 'Community Fellowship', notes: 'Quiet gathering for prayer and encouragement.' },
+        { id: 'nov-3-happy', day: 3, title: 'Happy Hour', time: '5:00 PM', location: 'Crystal Dining Room (CDR)', host: 'Hospitality Team', notes: 'Social hour with beverages and light bites.' },
+        { id: 'nov-3-band', day: 3, title: 'Blue Notes Big Band', time: '7:00 PM', location: 'Skylight Dining Room (SDR)', host: 'Blue Notes Big Band', notes: 'Evening big band performance.' },
+        { id: 'nov-4-mass', day: 4, title: 'Mass - Channel 16', time: '8:30 AM', location: 'Chapel (CH)', host: 'Chapel Broadcast', notes: 'Morning Mass in the Chapel or on Channel 16.' },
+        { id: 'nov-4-ficare', day: 4, title: 'Ficare Bank', time: '9:30 AM', location: 'Tower (T)', host: 'Ficare Representative', notes: 'On-site banking assistance in the Tower.' },
+        { id: 'nov-4-tech', day: 4, title: 'Tech Classes with Aiden', time: '10:00 AM', location: 'Crystal Dining Room (CDR)', host: 'Led by Aiden', notes: 'Bring your phone or tablet for hands-on help.' },
+        { id: 'nov-4-bible', day: 4, title: 'Bible Study w/ Pastor Dave', time: '10:30 AM', location: '6th Fl Tower (T)', host: 'Pastor Dave', notes: 'Weekly study on the 6th floor of the Tower.' },
+        { id: 'nov-4-cracker', day: 4, title: 'Trip To Cracker Barrel', time: '11:00 AM', location: 'Sign up in Lobby', host: 'Blue Palms Outings', notes: 'Please sign up in the lobby to reserve your seat.' },
+        { id: 'nov-4-events', day: 4, title: 'Current Events Group', time: '3:00 PM', location: 'Exercise Room (E)', host: 'Resident Discussion', notes: 'Lively conversation on the week’s news.' },
+        { id: 'nov-4-water', day: 4, title: 'Water Aerobics w/ Tony', time: '5:00 PM', location: 'Pool (P)', host: 'Led by Tony', notes: 'Low-impact pool workout.' },
+        { id: 'nov-5-communion', day: 5, title: 'Bible Study + Communion', time: '9:30 AM', location: 'Crystal Dining Room (CDR)', host: 'Pastoral Care', notes: 'Morning study and communion service.' },
+        { id: 'nov-5-publix', day: 5, title: 'Trip To Publix at Tampa Palms', time: '1:00 PM', location: 'Main Lobby Pickup', host: 'Blue Palms Transportation', notes: 'Afternoon grocery shuttle.' },
+        { id: 'nov-5-bingo', day: 5, title: 'BINGO', time: '2:00 PM', location: 'Crystal Dining Room (CDR)', host: 'Activities Team', notes: 'Thursday afternoon Bingo.' },
+        { id: 'nov-5-ralph', day: 5, title: 'Entertainment w/ Ralph', time: '2:00 PM', location: 'Skylight Dining Room (SDR)', host: 'Ralph', notes: 'Live music in the Skylight Dining Room.' },
+        { id: 'nov-5-jazz', day: 5, title: 'Autumn Beverage & Jazz Social', time: '3:00 PM', location: 'Crystal Dining Room (CDR)', host: 'Activities Team', notes: 'Seasonal drinks and smooth jazz.' },
+        { id: 'nov-6-walmart', day: 6, title: 'Trip To SuperWalmart & Aldi', time: '9:30 AM', location: 'Tower (T)', host: 'Blue Palms Transportation', notes: 'Morning shopping shuttle.' },
+        { id: 'nov-6-movie', day: 6, title: 'Friday Movie Matinee', time: '2:00 PM', location: 'Movie Room (M)', host: 'Movie Club', notes: 'Afternoon feature film with popcorn.' },
+        { id: 'nov-6-tea', day: 6, title: 'Friendsgiving Tea Party', time: '2:00 PM', location: 'Crystal Dining Room (CDR)', host: 'Hospitality Team', notes: 'Warm tea, pastries, and fellowship.' },
+        { id: 'nov-7-usf', day: 7, title: 'Trip to USF Publix & University Plaza', time: '9:00 AM', location: 'Main Lobby Pickup', host: 'Blue Palms Transportation', notes: 'Saturday morning shopping trip.' },
+        { id: 'nov-7-bingo', day: 7, title: 'Bingo w/ Easy Living', time: '1:30 PM', location: 'Crystal Dining Room (CDR)', host: 'Easy Living', notes: 'Weekend Bingo with prizes.' },
+        { id: 'nov-7-movie', day: 7, title: 'Saturday Movie Matinee', time: '2:00 PM', location: 'Movie Room (M)', host: 'Movie Club', notes: 'Weekend matinee screening.' },
+        { id: 'nov-8-vespers', day: 8, title: 'Vespers with Pastor Dave Haara', time: '5:00 PM', location: 'Chapel (CH)', host: 'Pastor Dave Haara', notes: 'Sunday evening vespers.' },
+        { id: 'nov-9-gratitude', day: 9, title: 'Gratitude Gathering', time: '3:00 PM', location: 'Courtyard / Bird Cage (C)', host: 'Community Fellowship', notes: 'Afternoon reflection in the Courtyard.' },
+        { id: 'nov-10-mens', day: 10, title: "Men's Group Meeting", time: '10:00 AM', location: 'Crystal Dining Room (CDR)', host: 'Resident Men’s Group', notes: 'Coffee and conversation.' },
+        { id: 'nov-10-band', day: 10, title: 'Blue Notes Big Band', time: '7:00 PM', location: 'Skylight Dining Room (SDR)', host: 'Blue Notes Big Band', notes: 'Evening big band performance.' },
+        { id: 'nov-11-mass', day: 11, title: 'Mass - Channel 16', time: '8:30 AM', location: 'Chapel (CH)', host: 'Chapel Broadcast', notes: 'Morning Mass in the Chapel or on Channel 16.' },
+        { id: 'nov-11-bible', day: 11, title: 'Bible Study w/ Pastor Dave', time: '10:30 AM', location: '6th Fl Tower (T)', host: 'Pastor Dave', notes: 'Weekly study on the 6th floor of the Tower.' },
+        { id: 'nov-11-carrabba', day: 11, title: "Trip To Carrabba's", time: '11:00 AM', location: 'Sign up in Lobby', host: 'Blue Palms Outings', notes: 'Sign up in the lobby for lunch outing.' },
+        { id: 'nov-11-ollie', day: 11, title: 'Ollie Class Conversational Art Therapy', time: '11:00 AM', location: 'Activity Room (A)', host: 'Ollie Class', notes: 'Creative expression and conversation.' },
+        { id: 'nov-11-vet', day: 11, title: 'Veterans Day Lunch', time: '11:00 AM', location: 'Crystal Dining Room (CDR)', host: 'Blue Palms Village', notes: 'Honoring our veterans. Sign up in lobby.' },
+        { id: 'nov-11-water', day: 11, title: 'Water Aerobics w/ Tony', time: '5:00 PM', location: 'Pool (P)', host: 'Led by Tony', notes: 'Low-impact pool workout.' },
+        { id: 'nov-12-paint', day: 12, title: 'Paint And Sip w/ Aiden', time: '3:00 PM', location: 'Crystal Dining Room (CDR)', host: 'Led by Aiden', notes: 'Guided painting with refreshments.' },
+        { id: 'nov-13-book', day: 13, title: 'Book Club', time: '10:00 AM', location: 'Oasis (O)', host: 'Resident Book Club', notes: 'Monthly book discussion in the Oasis.' },
+        { id: 'nov-14-worship', day: 14, title: 'Campus Wide Worship Event!!!', time: '10:00 AM', location: 'Courtyard / Bird Cage (C)', host: 'Blue Palms Community', notes: 'Special outdoor worship gathering.' },
+        { id: 'nov-14-crochet', day: 14, title: 'Crochet & Knitting Club', time: '2:00 PM', location: 'Activity Room (A)', host: 'Needlework Club', notes: 'Bring your current project or learn a stitch.' },
+        { id: 'nov-17-band', day: 17, title: 'Blue Notes Big Band', time: '7:00 PM', location: 'Skylight Dining Room (SDR)', host: 'Blue Notes Big Band', notes: 'Evening big band performance.' },
+        { id: 'nov-18-lib', day: 18, title: 'Library 2 Go', time: '10:00 AM', location: 'Tower (T)', host: 'Mobile Library', notes: 'Check out large-print books and audiobooks.' },
+        { id: 'nov-18-yuengling', day: 18, title: 'Trip To Yuengling Draft Haus & Kitchen', time: '11:00 AM', location: 'Sign up in Lobby', host: 'Blue Palms Outings', notes: 'Lunch outing — sign up in the lobby.' },
+        { id: 'nov-18-bee', day: 18, title: 'Bee Club', time: '2:00 PM', location: 'Crystal Dining Room (CDR)', host: 'Resident Bee Club', notes: 'Afternoon club gathering.' },
+        { id: 'nov-19-duo', day: 19, title: 'Just Us Duo', time: '2:00 PM', location: 'Skylight Dining Room (SDR)', host: 'Just Us Duo', notes: 'Live acoustic duo performance.' },
+        { id: 'nov-21-crabgrass', day: 21, title: 'Entertainment Crabgrass Cowboys', time: '2:00 PM', location: 'Crystal Dining Room (CDR)', host: 'Crabgrass Cowboys', notes: 'Live bluegrass & country entertainment.' },
+        { id: 'nov-23-cocoa', day: 23, title: 'Warm Company And Hot Drinks Social', time: '3:00 PM', location: 'Crystal Dining Room (CDR)', host: 'Hospitality Team', notes: 'Cozy afternoon drinks with neighbors.' },
+        { id: 'nov-24-happy', day: 24, title: 'Friendsgiving Happy Hour', time: '5:00 PM', location: 'Crystal Dining Room (CDR)', host: 'Hospitality Team', notes: 'Pre-Thanksgiving social hour.' },
+        { id: 'nov-25-cheddars', day: 25, title: 'Trip To Cheddars', time: '11:00 AM', location: 'Sign Up Sheet In Lobby', host: 'Blue Palms Outings', notes: 'Lunch outing — sign up in lobby.' },
+        { id: 'nov-26-mass', day: 26, title: 'Thanksgiving Mass - Channel 16', time: '10:00 AM', location: 'Chapel (CH)', host: 'Chapel Broadcast', notes: 'Thanksgiving Day Mass in the Chapel or on Channel 16.' },
+        { id: 'nov-26-bingo', day: 26, title: 'BINGO', time: '2:00 PM', location: 'Crystal Dining Room (CDR)', host: 'Activities Team', notes: 'Happy Thanksgiving! Afternoon Bingo.' },
+        { id: 'nov-28-crochet', day: 28, title: 'Crochet & Knitting Club', time: '2:00 PM', location: 'Activity Room (A)', host: 'Needlework Club', notes: 'Saturday afternoon needlework gathering.' },
+        { id: 'nov-30-bday', day: 30, title: 'Birthday Bash', time: '3:00 PM', location: 'Crystal Dining Room (CDR)', host: 'Blue Palms Community', notes: 'Celebrating all November birthdays with cake!' }
+      ];
+
+      let savedIds = ['nov-11-vet', 'nov-11-ollie', 'nov-26-mass'];
+      let manualActivities = [];
+      let viewMode = 'weekly';
+      let selectedWeek = 2;
+      let selectedDay = 11;
+      let lastRemoved = null;
+      let activeDetailId = null;
+
+      function loadFromPhone() {
+        try {
+          const rawSaved = localStorage.getItem(STORAGE_SAVED_KEY);
+          if (rawSaved) {
+            const parsed = JSON.parse(rawSaved);
+            if (Array.isArray(parsed)) savedIds = parsed;
+          }
+          const rawManual = localStorage.getItem(STORAGE_MANUAL_KEY);
+          if (rawManual) {
+            const parsedManual = JSON.parse(rawManual);
+            if (Array.isArray(parsedManual)) manualActivities = parsedManual;
+          }
+        } catch (e) {}
+      }
+
+      function saveToPhone() {
+        try {
+          localStorage.setItem(STORAGE_SAVED_KEY, JSON.stringify(savedIds));
+        } catch (e) {}
+      }
+
+      function getSavedActivities() {
+        const all = BASE_ACTIVITIES.concat(manualActivities);
+        return all
+          .filter(function (ev) { return savedIds.indexOf(ev.id) !== -1; })
+          .sort(function (a, b) {
+            if (a.day !== b.day) return a.day - b.day;
+            return a.time.localeCompare(b.time);
+          });
+      }
+
+      function getDayLabel(day) {
+        const date = new Date(2026, 10, day);
+        const weekday = date.toLocaleDateString('en-US', { weekday: 'long' });
+        return weekday + ', Nov ' + day;
+      }
+
+      function isInWeek(day, week) {
+        if (week === 1) return day >= 1 && day <= 7;
+        if (week === 2) return day >= 8 && day <= 14;
+        if (week === 3) return day >= 15 && day <= 21;
+        return day >= 22 && day <= 30;
+      }
+
+      function createScheduleCard(ev) {
+        const card = document.createElement('article');
+        card.setAttribute('data-component-id', 'card-elevated');
+        card.setAttribute('data-component-type', 'card');
+        card.setAttribute('data-component-variant', 'elevated');
+        card.className = 'rounded-lg bg-dark-surface-container-lowest border-2 border-dark-primary p-gutter-lg flex flex-col gap-gutter-md';
+
+        const topMeta = document.createElement('div');
+        topMeta.className = 'flex flex-wrap items-baseline justify-between gap-gutter-sm cursor-pointer border-b-2 border-dark-outline-variant pb-gutter-xs';
+        topMeta.addEventListener('click', function () { openDetailsModal(ev); });
+
+        const timeWrap = document.createElement('div');
+        timeWrap.className = 'flex items-center gap-gutter-xs text-dark-primary shrink-0';
+        timeWrap.innerHTML = '<span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">schedule</span>';
+
+        const timeSpan = document.createElement('span');
+        timeSpan.className = 'font-mono text-title-md font-bold tabular-nums';
+        timeSpan.setAttribute('data-design-text-token', 'title-md');
+        timeSpan.textContent = ev.time;
+        timeWrap.appendChild(timeSpan);
+        topMeta.appendChild(timeWrap);
+
+        const dateSpan = document.createElement('span');
+        dateSpan.className = 'font-headline text-title-lg font-bold text-light-on-primary';
+        dateSpan.setAttribute('data-design-text-token', 'title-lg');
+        dateSpan.textContent = getDayLabel(ev.day);
+        topMeta.appendChild(dateSpan);
+
+        card.appendChild(topMeta);
+
+        const bodyWrap = document.createElement('div');
+        bodyWrap.className = 'flex flex-col gap-gutter-xs cursor-pointer';
+        bodyWrap.addEventListener('click', function () { openDetailsModal(ev); });
+
+        const titleEl = document.createElement('h3');
+        titleEl.className = 'font-headline text-headline-md font-bold text-light-on-primary text-balance';
+        titleEl.setAttribute('data-design-text-token', 'headline-md');
+        titleEl.textContent = ev.title;
+        bodyWrap.appendChild(titleEl);
+
+        const locRow = document.createElement('div');
+        locRow.className = 'inline-flex items-center gap-gutter-xs text-dark-on-surface';
+        locRow.innerHTML = '<span class="material-symbols-outlined text-title-md text-dark-primary shrink-0" aria-hidden="true">location_on</span>';
+        const locSpan = document.createElement('span');
+        locSpan.className = 'font-body text-body-md font-bold';
+        locSpan.setAttribute('data-design-text-token', 'body-md');
+        locSpan.textContent = ev.location;
+        locRow.appendChild(locSpan);
+        bodyWrap.appendChild(locRow);
+
+        card.appendChild(bodyWrap);
+
+        const actions = document.createElement('div');
+        actions.className = 'grid grid-cols-2 gap-gutter-sm pt-gutter-xs border-t-2 border-dark-outline-variant';
+
+        const detailsBtn = document.createElement('button');
+        detailsBtn.type = 'button';
+        detailsBtn.className = 'inline-flex items-center justify-center gap-gutter-xs min-h-[48px] px-gutter-md py-gutter-xs rounded-md bg-dark-surface-container-low text-light-on-primary border-2 border-dark-outline font-label text-label-md font-bold hover:border-dark-primary';
+        detailsBtn.innerHTML = '<span class="material-symbols-outlined text-title-md text-dark-primary" aria-hidden="true">info</span><span data-design-text-token="label-md">Details</span>';
+        detailsBtn.addEventListener('click', function () { openDetailsModal(ev); });
+
+        const removeBtn = document.createElement('button');
+        removeBtn.type = 'button';
+        removeBtn.className = 'inline-flex items-center justify-center gap-gutter-xs min-h-[48px] px-gutter-md py-gutter-xs rounded-md bg-dark-error-container text-light-on-primary border-2 border-dark-error font-label text-label-md font-bold hover:opacity-90';
+        removeBtn.innerHTML = '<span class="material-symbols-outlined text-title-md text-dark-error" aria-hidden="true">bookmark_remove</span><span data-design-text-token="label-md">Remove</span>';
+        removeBtn.addEventListener('click', function () { removeSaved(ev); });
+
+        actions.appendChild(detailsBtn);
+        actions.appendChild(removeBtn);
+        card.appendChild(actions);
+
+        return card;
+      }
+
+      function render() {
+        const allSaved = getSavedActivities();
+        document.getElementById('header-saved-count').textContent = String(allSaved.length);
+
+        const weeklyBtn = document.getElementById('mode-weekly-btn');
+        const dailyBtn = document.getElementById('mode-daily-btn');
+        const weeklyControls = document.getElementById('weekly-controls');
+        const dailyControls = document.getElementById('daily-controls');
+
+        if (viewMode === 'weekly') {
+          weeklyBtn.setAttribute('aria-selected', 'true');
+          weeklyBtn.className = 'inline-flex items-center justify-center gap-gutter-xs min-h-[48px] px-gutter-md py-gutter-xs rounded-md bg-dark-primary text-dark-on-primary border-2 border-light-on-primary font-label text-label-lg font-bold transition-colors duration-state-change ease-state-change';
+          dailyBtn.setAttribute('aria-selected', 'false');
+          dailyBtn.className = 'inline-flex items-center justify-center gap-gutter-xs min-h-[48px] px-gutter-md py-gutter-xs rounded-md bg-dark-surface-container-low text-light-on-primary border-2 border-dark-outline font-label text-label-lg font-bold transition-colors duration-state-change ease-state-change hover:border-dark-primary';
+          weeklyControls.hidden = false;
+          dailyControls.hidden = true;
+        } else {
+          dailyBtn.setAttribute('aria-selected', 'true');
+          dailyBtn.className = 'inline-flex items-center justify-center gap-gutter-xs min-h-[48px] px-gutter-md py-gutter-xs rounded-md bg-dark-primary text-dark-on-primary border-2 border-light-on-primary font-label text-label-lg font-bold transition-colors duration-state-change ease-state-change';
+          weeklyBtn.setAttribute('aria-selected', 'false');
+          weeklyBtn.className = 'inline-flex items-center justify-center gap-gutter-xs min-h-[48px] px-gutter-md py-gutter-xs rounded-md bg-dark-surface-container-low text-light-on-primary border-2 border-dark-outline font-label text-label-lg font-bold transition-colors duration-state-change ease-state-change hover:border-dark-primary';
+          weeklyControls.hidden = true;
+          dailyControls.hidden = false;
+        }
+
+        document.querySelectorAll('.week-pill').forEach(function (btn) {
+          const w = parseInt(btn.getAttribute('data-week'), 10);
+          if (w === selectedWeek) {
+            btn.className = 'week-pill min-h-[52px] px-gutter-md py-gutter-sm rounded-md bg-dark-primary text-dark-on-primary border-2 border-light-on-primary font-headline text-title-lg font-bold transition-colors duration-state-change ease-state-change';
+          } else {
+            btn.className = 'week-pill min-h-[52px] px-gutter-md py-gutter-sm rounded-md bg-dark-surface-container-lowest text-light-on-primary border-2 border-dark-outline font-headline text-title-lg font-bold transition-colors duration-state-change ease-state-change hover:border-dark-primary';
+          }
+        });
+
+        const visible = viewMode === 'weekly'
+          ? allSaved.filter(function (ev) { return isInWeek(ev.day, selectedWeek); })
+          : allSaved.filter(function (ev) { return ev.day === selectedDay; });
+
+        if (viewMode === 'weekly') {
+          document.getElementById('week-summary-count').textContent = visible.length + ' saved this week';
+        } else {
+          document.getElementById('daily-date-label').textContent = getDayLabel(selectedDay);
+          document.getElementById('daily-count-label').textContent = visible.length + (visible.length === 1 ? ' saved activity' : ' saved activities');
+        }
+
+        const listEl = document.getElementById('schedule-list');
+        const emptyEl = document.getElementById('empty-state');
+        listEl.innerHTML = '';
+
+        if (visible.length === 0) {
+          emptyEl.hidden = false;
+          document.getElementById('empty-title').textContent = viewMode === 'weekly'
+            ? 'No saved activities for this week'
+            : 'No saved activities on ' + getDayLabel(selectedDay);
+        } else {
+          emptyEl.hidden = true;
+          visible.forEach(function (ev) {
+            listEl.appendChild(createScheduleCard(ev));
+          });
+        }
+      }
+
+      function removeSaved(ev) {
+        savedIds = savedIds.filter(function (id) { return id !== ev.id; });
+        saveToPhone();
+        lastRemoved = ev;
+        document.getElementById('undo-message').textContent = 'Removed "' + ev.title + '"';
+        document.getElementById('undo-banner').hidden = false;
+        render();
+      }
+
+      document.getElementById('undo-btn').addEventListener('click', function () {
+        if (!lastRemoved) return;
+        if (savedIds.indexOf(lastRemoved.id) === -1) {
+          savedIds.push(lastRemoved.id);
+          saveToPhone();
+        }
+        lastRemoved = null;
+        document.getElementById('undo-banner').hidden = true;
+        render();
+      });
+
+      document.getElementById('mode-weekly-btn').addEventListener('click', function () {
+        viewMode = 'weekly';
+        render();
+      });
+      document.getElementById('mode-daily-btn').addEventListener('click', function () {
+        viewMode = 'daily';
+        render();
+      });
+
+      document.querySelectorAll('.week-pill').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          selectedWeek = parseInt(btn.getAttribute('data-week'), 10);
+          render();
+        });
+      });
+
+      document.getElementById('prev-day-btn').addEventListener('click', function () {
+        selectedDay = selectedDay > 1 ? selectedDay - 1 : 30;
+        render();
+      });
+      document.getElementById('next-day-btn').addEventListener('click', function () {
+        selectedDay = selectedDay < 30 ? selectedDay + 1 : 1;
+        render();
+      });
+
+      const detailsModal = document.getElementById('activity-details-modal');
+      function openDetailsModal(ev) {
+        activeDetailId = ev.id;
+        document.getElementById('details-datetime').textContent = getDayLabel(ev.day) + ' · ' + ev.time;
+        document.getElementById('details-title').textContent = ev.title;
+        document.getElementById('details-location').textContent = ev.location;
+        document.getElementById('details-host').textContent = ev.host || 'Blue Palms Village';
+        document.getElementById('details-notes').textContent = ev.notes || 'No additional notes for this activity.';
+        detailsModal.hidden = false;
+        document.getElementById('close-details-btn').focus();
+      }
+      function closeDetailsModal() {
+        detailsModal.hidden = true;
+        activeDetailId = null;
+      }
+
+      document.getElementById('close-details-btn').addEventListener('click', closeDetailsModal);
+      detailsModal.addEventListener('click', function (e) {
+        if (e.target === detailsModal) closeDetailsModal();
+      });
+      document.getElementById('details-remove-btn').addEventListener('click', function () {
+        if (!activeDetailId) return;
+        const ev = getSavedActivities().find(function (item) { return item.id === activeDetailId; });
+        closeDetailsModal();
+        if (ev) removeSaved(ev);
+      });
+
+      loadFromPhone();
+      render();
+    })();
+  </script>
+
+
+</body></html>

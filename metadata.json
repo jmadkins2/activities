@@ -1,0 +1,6 @@
+{
+  "name": "Blue Palms Activities Calendar",
+  "description": "Monthly activities calendar, personalized schedule, saved events, printed calendar scanner, and community portal sync for Blue Palms Village at Fletcher.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

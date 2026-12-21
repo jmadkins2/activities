@@ -1,0 +1,107 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.high-contrast, .high-contrast *));
+
+@theme {
+  /* Light theme tokens from Stitch design system */
+  --color-light-primary: #10432f;
+  --color-light-on-primary: #ffffff;
+  --color-light-primary-container: #2b5b45;
+  --color-light-on-primary-container: #9ed1b5;
+  --color-light-secondary: #a23e18;
+  --color-light-on-secondary: #ffffff;
+  --color-light-secondary-container: #ffdbcf;
+  --color-light-on-secondary-container: #5c1900;
+  --color-light-tertiary: #5d2d2e;
+  --color-light-on-tertiary: #ffffff;
+  --color-light-tertiary-container: #ffdad9;
+  --color-light-on-tertiary-container: #360e10;
+  --color-light-error: #ba1a1a;
+  --color-light-on-error: #ffffff;
+  --color-light-error-container: #ffdad6;
+  --color-light-on-error-container: #93000a;
+  --color-light-background: #fbf9f5;
+  --color-light-on-background: #1b1c1a;
+  --color-light-surface: #fbf9f5;
+  --color-light-surface-dim: #dbdad6;
+  --color-light-surface-bright: #fbf9f5;
+  --color-light-surface-container-lowest: #ffffff;
+  --color-light-surface-container-low: #f5f3ef;
+  --color-light-surface-container: #efeeea;
+  --color-light-surface-container-high: #eae8e4;
+  --color-light-surface-container-highest: #e4e2de;
+  --color-light-on-surface: #1b1c1a;
+  --color-light-surface-variant: #dce5dd;
+  --color-light-on-surface-variant: #414943;
+  --color-light-outline: #717973;
+  --color-light-outline-variant: #c0c9c1;
+  --color-light-inverse-surface: #30312e;
+  --color-light-inverse-on-surface: #f2f0ed;
+  --color-light-inverse-primary: #9fd2b6;
+
+  /* High-contrast / dark theme tokens from Stitch design system */
+  --color-hc-primary: #9fd2b6;
+  --color-hc-on-primary: #013825;
+  --color-hc-primary-container: #2b5b45;
+  --color-hc-on-primary-container: #9ed1b5;
+  --color-hc-secondary: #ffb59c;
+  --color-hc-on-secondary: #5c1900;
+  --color-hc-secondary-container: #852a03;
+  --color-hc-on-secondary-container: #ffa080;
+  --color-hc-error: #ffb4ab;
+  --color-hc-on-error: #690005;
+  --color-hc-error-container: #93000a;
+  --color-hc-on-error-container: #ffdad6;
+  --color-hc-background: #131412;
+  --color-hc-surface: #131412;
+  --color-hc-surface-lowest: #0e0e0c;
+  --color-hc-surface-low: #1b1c1a;
+  --color-hc-surface-container: #1f201e;
+  --color-hc-surface-high: #2a2a28;
+  --color-hc-surface-highest: #343532;
+  --color-hc-on-surface: #e4e2de;
+  --color-hc-on-surface-variant: #c0c9c1;
+  --color-hc-outline: #8a938c;
+  --color-hc-outline-variant: #414943;
+
+  /* Typography */
+  --font-display: "Atkinson Hyperlegible", sans-serif;
+  --font-headline: "Atkinson Hyperlegible", sans-serif;
+  --font-title: "Atkinson Hyperlegible", sans-serif;
+  --font-body: "Cabin", sans-serif;
+  --font-label: "Cabin", sans-serif;
+  --font-mono: "Spline Sans Mono", monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-body);
+    background-color: var(--color-light-surface);
+    color: var(--color-light-on-surface);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  html.high-contrast {
+    background-color: var(--color-hc-surface);
+    color: #ffffff;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: inherit;
+    color: inherit;
+  }
+}
+
+/* Smooth reduced-motion respect */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

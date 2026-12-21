@@ -1,0 +1,808 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Monthly Activities Calendar (High Contrast) — Blue Palms Village at Fletcher</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="6fa60976af817648===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#10432F',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#2B5B45',
+        'light-on-primary-container': '#9ED1B5',
+        'light-secondary': '#A23E18',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFDBCF',
+        'light-on-secondary-container': '#5C1900',
+        'light-tertiary': '#5D2D2E',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFDAD9',
+        'light-on-tertiary-container': '#360E10',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FBF9F5',
+        'light-on-background': '#1B1C1A',
+        'light-surface': '#FBF9F5',
+        'light-surface-dim': '#DBDAD6',
+        'light-surface-bright': '#FBF9F5',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F5F3EF',
+        'light-surface-container': '#EFEEEA',
+        'light-surface-container-high': '#EAE8E4',
+        'light-surface-container-highest': '#E4E2DE',
+        'light-on-surface': '#1B1C1A',
+        'light-surface-variant': '#DCE5DD',
+        'light-on-surface-variant': '#414943',
+        'light-outline': '#717973',
+        'light-outline-variant': '#C0C9C1',
+        'light-inverse-surface': '#30312E',
+        'light-inverse-on-surface': '#F2F0ED',
+        'light-inverse-primary': '#9FD2B6',
+        'dark-primary': '#9FD2B6',
+        'dark-on-primary': '#013825',
+        'dark-primary-container': '#2B5B45',
+        'dark-on-primary-container': '#9ED1B5',
+        'dark-secondary': '#FFB59C',
+        'dark-on-secondary': '#5C1900',
+        'dark-secondary-container': '#852A03',
+        'dark-on-secondary-container': '#FFA080',
+        'dark-tertiary': '#FCB4B4',
+        'dark-on-tertiary': '#502224',
+        'dark-tertiary-container': '#784344',
+        'dark-on-tertiary-container': '#FBB3B3',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#131412',
+        'dark-on-background': '#E4E2DE',
+        'dark-surface': '#131412',
+        'dark-surface-dim': '#131412',
+        'dark-surface-bright': '#393937',
+        'dark-surface-container-lowest': '#0E0E0C',
+        'dark-surface-container-low': '#1B1C1A',
+        'dark-surface-container': '#1F201E',
+        'dark-surface-container-high': '#2A2A28',
+        'dark-surface-container-highest': '#343532',
+        'dark-on-surface': '#E4E2DE',
+        'dark-surface-variant': '#414943',
+        'dark-on-surface-variant': '#C0C9C1',
+        'dark-outline': '#8A938C',
+        'dark-outline-variant': '#414943',
+        'dark-inverse-surface': '#E4E2DE',
+        'dark-inverse-on-surface': '#30312E',
+        'dark-inverse-primary': '#386851',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Atkinson Hyperlegible"', 'sans-serif'],
+        'headline': ['"Atkinson Hyperlegible"', 'sans-serif'],
+        'title': ['"Atkinson Hyperlegible"', 'sans-serif'],
+        'body': ['"Cabin"', 'sans-serif'],
+        'label': ['"Cabin"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.15px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['17px', { lineHeight: '25px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.15px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cabin:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-dark-surface text-light-on-primary antialiased">
+  <div class="min-h-screen max-w-md mx-auto bg-dark-surface flex flex-col">
+
+    <!-- Sticky Forest Green High-Contrast Header -->
+    <header class="sticky top-0 z-20 bg-light-primary text-light-on-primary border-b-2 border-dark-primary px-page-margin pt-gutter-lg pb-gutter-md flex flex-col gap-gutter-md">
+      <div class="flex items-center justify-between gap-gutter-md">
+        <div class="flex flex-col min-w-0">
+          <span class="font-label text-label-md font-bold text-dark-primary" data-design-text-token="label-md">Blue Palms Village at Fletcher</span>
+          <h1 class="font-display text-display-lg-mobile font-bold text-light-on-primary" data-design-text-token="display-lg-mobile">November 2026</h1>
+        </div>
+        <!-- COMPONENT: button-with-icon -->
+        <button id="open-add-modal-btn" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-gutter-xs min-h-[48px] px-gutter-md py-gutter-sm rounded-md bg-dark-primary text-dark-on-primary border-2 border-light-on-primary font-label text-label-lg font-bold transition-colors duration-state-change ease-state-change hover:bg-light-on-primary hover:text-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-on-primary shrink-0">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">add</span>
+          <span data-design-text-token="label-lg">Add Activity</span>
+        </button>
+      </div>
+
+      <!-- View Filter Chips -->
+      <div class="flex items-center gap-gutter-sm" role="tablist" aria-label="Calendar view filter">
+        <!-- COMPONENT: chip-filter -->
+        <button id="filter-all-btn" data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" aria-pressed="true" type="button" class="inline-flex items-center justify-center min-h-[44px] px-gutter-lg py-gutter-xs rounded-full bg-dark-primary text-dark-on-primary border-2 border-light-on-primary font-label text-label-md font-bold transition-colors duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-on-primary">
+          <span data-design-text-token="label-md">All Activities</span>
+        </button>
+        <!-- COMPONENT: chip-action -->
+        <a id="filter-saved-btn" href="../personalized-schedule-high-contrast/PersonalizedScheduleHighContrast.html" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" class="inline-flex items-center justify-center gap-gutter-xs min-h-[44px] px-gutter-lg py-gutter-xs rounded-full bg-dark-surface-container-lowest text-light-on-primary border-2 border-dark-primary font-label text-label-md font-bold transition-colors duration-state-change ease-state-change hover:bg-dark-surface-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-dark-primary">
+          <span class="material-symbols-outlined text-title-md text-dark-primary" aria-hidden="true" style="font-variation-settings: &#39;FILL&#39; 1;">bookmark</span>
+          <span id="saved-count-label" data-design-text-token="label-md">My Saved (3)</span>
+        </a>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-page-margin py-gutter-lg flex flex-col gap-gutter-xl pb-section">
+
+      <!-- Month Overview Grid -->
+      <section aria-label="November 2026 calendar grid" class="rounded-lg bg-dark-surface-container-lowest border-2 border-dark-outline p-gutter-md flex flex-col gap-gutter-sm">
+        <div class="flex items-center justify-between px-gutter-xs">
+          <span class="font-label text-label-md font-bold text-light-on-primary" data-design-text-token="label-md">Tap any day to see activities</span>
+          <div class="flex items-center gap-gutter-md">
+            <span class="inline-flex items-center gap-gutter-xs font-label text-label-sm font-bold text-dark-primary" data-design-text-token="label-sm">
+              <span class="w-2.5 h-2.5 rounded-full bg-dark-primary inline-block border border-light-on-primary" aria-hidden="true"></span>
+              Saved
+            </span>
+            <span class="inline-flex items-center gap-gutter-xs font-label text-label-sm font-bold text-dark-secondary" data-design-text-token="label-sm">
+              <span class="w-2.5 h-2.5 rounded-full bg-dark-secondary inline-block border border-light-on-primary" aria-hidden="true"></span>
+              Events
+            </span>
+          </div>
+        </div>
+
+        <!-- Day of week headers -->
+        <div class="grid grid-cols-7 gap-gutter-xs text-center pt-gutter-xs">
+          <span class="font-label text-label-sm font-bold text-dark-primary" data-design-text-token="label-sm">Sun</span>
+          <span class="font-label text-label-sm font-bold text-dark-primary" data-design-text-token="label-sm">Mon</span>
+          <span class="font-label text-label-sm font-bold text-dark-primary" data-design-text-token="label-sm">Tue</span>
+          <span class="font-label text-label-sm font-bold text-dark-primary" data-design-text-token="label-sm">Wed</span>
+          <span class="font-label text-label-sm font-bold text-dark-primary" data-design-text-token="label-sm">Thu</span>
+          <span class="font-label text-label-sm font-bold text-dark-primary" data-design-text-token="label-sm">Fri</span>
+          <span class="font-label text-label-sm font-bold text-dark-primary" data-design-text-token="label-sm">Sat</span>
+        </div>
+
+        <!-- Calendar Days Grid (populated by JS) -->
+        <div id="calendar-grid" class="grid grid-cols-7 gap-gutter-xs"></div>
+      </section>
+
+      <!-- Selected Day Agenda -->
+      <section aria-label="Selected day activities" class="flex flex-col gap-gutter-md">
+        <div class="flex items-baseline justify-between gap-gutter-sm border-b-2 border-dark-outline-variant pb-gutter-xs">
+          <h2 id="agenda-heading" class="font-headline text-headline-md font-bold text-light-on-primary text-balance" data-design-text-token="headline-md">Wednesday, Nov 11</h2>
+          <span id="agenda-count" class="font-label text-label-md font-bold text-dark-primary tabular-nums" data-design-text-token="label-md">6 activities</span>
+        </div>
+
+        <!-- Activity Cards List -->
+        <div id="activity-list" class="flex flex-col gap-gutter-md"></div>
+
+        <!-- Empty State -->
+        <div id="empty-state" hidden class="rounded-lg bg-dark-surface-container-lowest border-2 border-dark-outline p-gutter-xl flex flex-col items-center text-center gap-gutter-md">
+          <span class="material-symbols-outlined text-display-lg-mobile text-dark-primary" aria-hidden="true">event_available</span>
+          <div class="flex flex-col gap-gutter-xs">
+            <h3 class="font-title text-title-lg font-bold text-light-on-primary" data-design-text-token="title-lg">No saved activities on this day</h3>
+            <p class="font-body text-body-md font-semibold text-dark-on-surface text-pretty" data-design-text-token="body-md">Switch to All Activities to pick events for this day, or add a new activity manually.</p>
+          </div>
+          <button id="empty-show-all-btn" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center min-h-[48px] px-gutter-lg py-gutter-sm rounded-md bg-dark-surface-container-low text-light-on-primary border-2 border-dark-primary font-label text-label-lg font-bold hover:bg-dark-surface-container">
+            <span data-design-text-token="label-lg">Show All Activities</span>
+          </button>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Add Activity Modal -->
+    <div id="add-activity-modal" hidden class="fixed inset-0 z-30 bg-dark-surface-container-lowest/85 flex items-end sm:items-center justify-center p-page-margin" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="w-full max-w-md rounded-xl bg-dark-surface-container-lowest border-2 border-dark-primary p-gutter-xl flex flex-col gap-gutter-lg">
+        <div class="flex items-center justify-between gap-gutter-md">
+          <h2 id="modal-title" class="font-headline text-headline-md font-bold text-light-on-primary" data-design-text-token="headline-md">Add a New Activity</h2>
+          <!-- COMPONENT: button-icon -->
+          <button id="close-modal-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Close add activity form" class="inline-flex items-center justify-center w-11 h-11 rounded-md bg-dark-surface-container-low text-light-on-primary border-2 border-dark-outline hover:border-dark-primary">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+          </button>
+        </div>
+
+        <form id="add-activity-form" class="flex flex-col gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <label for="input-title" class="font-label text-label-md font-bold text-light-on-primary" data-design-text-token="label-md">Activity Name</label>
+            <input id="input-title" type="text" required placeholder="e.g., Afternoon Tea in the Courtyard" class="min-h-[48px] px-gutter-md py-gutter-sm rounded-md bg-dark-surface-container-low border-2 border-dark-outline text-light-on-primary placeholder:text-dark-on-surface-variant font-body text-body-md font-semibold focus:border-dark-primary focus:ring-dark-primary">
+          </div>
+
+          <div class="grid grid-cols-2 gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <label for="input-day" class="font-label text-label-md font-bold text-light-on-primary" data-design-text-token="label-md">Day in November</label>
+              <select id="input-day" class="min-h-[48px] px-gutter-md py-gutter-sm rounded-md bg-dark-surface-container-low border-2 border-dark-outline text-light-on-primary font-body text-body-md font-semibold focus:border-dark-primary focus:ring-dark-primary">
+                <!-- Populated by JS -->
+              </select>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <label for="input-time" class="font-label text-label-md font-bold text-light-on-primary" data-design-text-token="label-md">Time</label>
+              <input id="input-time" type="text" required value="3:30 PM" placeholder="e.g., 3:30 PM" class="min-h-[48px] px-gutter-md py-gutter-sm rounded-md bg-dark-surface-container-low border-2 border-dark-outline text-light-on-primary placeholder:text-dark-on-surface-variant font-body text-body-md font-semibold focus:border-dark-primary focus:ring-dark-primary">
+            </div>
+          </div>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <label for="input-location" class="font-label text-label-md font-bold text-light-on-primary" data-design-text-token="label-md">Location</label>
+            <input id="input-location" type="text" required placeholder="e.g., Garden Courtyard" class="min-h-[48px] px-gutter-md py-gutter-sm rounded-md bg-dark-surface-container-low border-2 border-dark-outline text-light-on-primary placeholder:text-dark-on-surface-variant font-body text-body-md font-semibold focus:border-dark-primary focus:ring-dark-primary">
+          </div>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <label for="input-notes" class="font-label text-label-md font-bold text-light-on-primary" data-design-text-token="label-md">Notes (optional)</label>
+            <input id="input-notes" type="text" placeholder="e.g., Bring a sweater" class="min-h-[48px] px-gutter-md py-gutter-sm rounded-md bg-dark-surface-container-low border-2 border-dark-outline text-light-on-primary placeholder:text-dark-on-surface-variant font-body text-body-md font-semibold focus:border-dark-primary focus:ring-dark-primary">
+          </div>
+
+          <div class="grid grid-cols-2 gap-gutter-md pt-gutter-sm">
+            <!-- COMPONENT: button-secondary -->
+            <button id="cancel-modal-btn" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center min-h-[48px] px-gutter-lg py-gutter-sm rounded-md bg-dark-surface-container-low text-light-on-primary border-2 border-dark-outline font-label text-label-lg font-bold hover:border-dark-primary">
+              <span data-design-text-token="label-lg">Cancel</span>
+            </button>
+            <!-- COMPONENT: button-primary -->
+            <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="inline-flex items-center justify-center min-h-[48px] px-gutter-lg py-gutter-sm rounded-md bg-dark-primary text-dark-on-primary border-2 border-light-on-primary font-label text-label-lg font-bold hover:bg-light-on-primary hover:text-light-primary">
+              <span data-design-text-token="label-lg">Save Activity</span>
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- Activity Details Modal -->
+    <div id="activity-details-modal" hidden class="fixed inset-0 z-30 bg-dark-surface-container-lowest/85 flex items-end sm:items-center justify-center p-page-margin" role="dialog" aria-modal="true" aria-labelledby="details-title">
+      <div class="w-full max-w-md rounded-xl bg-dark-surface-container-lowest border-2 border-dark-primary p-gutter-xl flex flex-col gap-gutter-lg">
+        <div class="flex items-start justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <span id="details-manual-badge" hidden class="inline-flex items-center gap-gutter-xs self-start px-gutter-sm py-gutter-xs rounded-full bg-dark-secondary text-dark-on-secondary border-2 border-light-on-primary font-label text-label-sm font-bold">
+              <span class="material-symbols-outlined text-label-md" aria-hidden="true">edit_calendar</span>
+              <span data-design-text-token="label-sm">Added by You</span>
+            </span>
+            <h2 id="details-title" class="font-headline text-headline-md font-bold text-light-on-primary text-balance" data-design-text-token="headline-md">Activity Title</h2>
+          </div>
+          <!-- COMPONENT: button-icon -->
+          <button id="close-details-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Close activity details" class="inline-flex items-center justify-center w-11 h-11 rounded-md bg-dark-surface-container-low text-light-on-primary border-2 border-dark-outline hover:border-dark-primary shrink-0">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+          </button>
+        </div>
+
+        <div class="rounded-lg bg-dark-surface-container-low border-2 border-dark-outline p-gutter-md flex flex-col gap-gutter-sm">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-title-lg text-dark-primary shrink-0" aria-hidden="true">schedule</span>
+            <span id="details-datetime" class="font-mono text-mono-md font-bold text-light-on-primary tabular-nums" data-design-text-token="mono-md">Wednesday, Nov 11 · 11:00 AM</span>
+          </div>
+          <div class="flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-title-lg text-dark-primary shrink-0" aria-hidden="true">location_on</span>
+            <span id="details-location" class="font-body text-body-md font-bold text-light-on-primary" data-design-text-token="body-md">Crystal Dining Room (CDR)</span>
+          </div>
+          <div class="flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-title-lg text-dark-primary shrink-0" aria-hidden="true">person</span>
+            <span id="details-host" class="font-body text-body-md font-semibold text-dark-on-surface" data-design-text-token="body-md">Led by Clara</span>
+          </div>
+        </div>
+
+        <p id="details-notes" class="font-body text-body-lg font-semibold text-light-on-primary text-pretty" data-design-text-token="body-lg">Activity description goes here.</p>
+
+        <div class="flex flex-col gap-gutter-sm pt-gutter-xs">
+          <button id="details-toggle-save-btn" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm min-h-[48px] px-gutter-lg py-gutter-sm rounded-md bg-dark-primary text-dark-on-primary border-2 border-light-on-primary font-label text-label-lg font-bold transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">bookmark_add</span>
+            <span data-design-text-token="label-lg">Save to My Calendar</span>
+          </button>
+
+          <button id="details-delete-btn" hidden data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm min-h-[48px] px-gutter-lg py-gutter-sm rounded-md bg-dark-error-container text-light-on-primary border-2 border-dark-error font-label text-label-lg font-bold transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">delete</span>
+            <span data-design-text-token="label-lg">Delete Added Activity</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    (function () {
+      const STORAGE_SAVED_KEY = 'bluepalms_nov2026_saved_ids';
+      const STORAGE_MANUAL_KEY = 'bluepalms_nov2026_manual_events';
+
+      const BASE_ACTIVITIES = [
+        { id: 'nov-1-church', day: 1, title: 'Trips To Church', time: '8:45 AM', location: 'Transportation Schedule', host: 'Blue Palms Transportation', notes: 'Please check the Transportation Schedule at the front desk.' },
+        { id: 'nov-1-mass', day: 1, title: 'Mass - Channel 16', time: '10:00 AM', location: 'Chapel (CH)', host: 'Chapel Broadcast', notes: 'Sunday Mass available in the Chapel or on Channel 16.' },
+        { id: 'nov-1-vespers', day: 1, title: 'Vespers with Pastor Freddie Fritz', time: '5:00 PM', location: 'Chapel (CH)', host: 'Pastor Freddie Fritz', notes: 'Evening vespers service in the Chapel.' },
+        { id: 'nov-2-flea', day: 2, title: 'Flea Market', time: '10:00 AM', location: '2nd Fl Btw B & C', host: 'Resident Bazaar', notes: 'Browse resident finds and treasures on the 2nd floor.' },
+        { id: 'nov-2-chair', day: 2, title: 'Chair Dancing w/ Gail', time: '2:00 PM', location: 'Exercise Room (E)', host: 'Led by Gail', notes: 'Upbeat seated movement and music.' },
+        { id: 'nov-2-bingo', day: 2, title: 'Penny BINGO', time: '2:00 PM', location: 'Crystal Dining Room (CDR)', host: 'Activities Team', notes: 'Bring your pennies for friendly afternoon rounds.' },
+        { id: 'nov-2-spero', day: 2, title: 'Entertainment with George Spero', time: '2:30 PM', location: 'Skylight Dining Room (SDR)', host: 'George Spero', notes: 'Live afternoon music in the Skylight Dining Room.' },
+        { id: 'nov-2-water', day: 2, title: 'Water Aerobics w/ Tony', time: '5:00 PM', location: 'Pool (P)', host: 'Led by Tony', notes: 'Low-impact pool workout.' },
+        { id: 'nov-3-bible', day: 3, title: 'Mission Hill Bible Study', time: '10:00 AM', location: 'Oasis (O)', host: 'Mission Hill Group', notes: 'Morning scripture study in the Oasis.' },
+        { id: 'nov-3-zumba', day: 3, title: 'Fitness - Chair Zumba', time: '10:00 AM', location: 'Exercise Room (E)', host: 'Fitness Team', notes: 'Rhythmic seated cardio session.' },
+        { id: 'nov-3-giftnook', day: 3, title: 'Gift Nook Open', time: '10:00 AM', location: 'Tower (T)', host: 'Volunteer Staff', notes: 'Stop by for cards, snacks, and gifts.' },
+        { id: 'nov-3-bridge', day: 3, title: 'Bridge', time: '1:00 PM', location: 'Crossroads', host: 'Bridge Club', notes: 'Afternoon card tables open to all players.' },
+        { id: 'nov-3-prayer', day: 3, title: 'Prayer & Support Group', time: '2:00 PM', location: 'Oasis (O)', host: 'Community Fellowship', notes: 'Quiet gathering for prayer and encouragement.' },
+        { id: 'nov-3-happy', day: 3, title: 'Happy Hour', time: '5:00 PM', location: 'Crystal Dining Room (CDR)', host: 'Hospitality Team', notes: 'Social hour with beverages and light bites.' },
+        { id: 'nov-3-band', day: 3, title: 'Blue Notes Big Band', time: '7:00 PM', location: 'Skylight Dining Room (SDR)', host: 'Blue Notes Big Band', notes: 'Evening big band performance.' },
+        { id: 'nov-4-mass', day: 4, title: 'Mass - Channel 16', time: '8:30 AM', location: 'Chapel (CH)', host: 'Chapel Broadcast', notes: 'Morning Mass in the Chapel or on Channel 16.' },
+        { id: 'nov-4-ficare', day: 4, title: 'Ficare Bank', time: '9:30 AM', location: 'Tower (T)', host: 'Ficare Representative', notes: 'On-site banking assistance in the Tower.' },
+        { id: 'nov-4-tech', day: 4, title: 'Tech Classes with Aiden', time: '10:00 AM', location: 'Crystal Dining Room (CDR)', host: 'Led by Aiden', notes: 'Bring your phone or tablet for hands-on help.' },
+        { id: 'nov-4-bible', day: 4, title: 'Bible Study w/ Pastor Dave', time: '10:30 AM', location: '6th Fl Tower (T)', host: 'Pastor Dave', notes: 'Weekly study on the 6th floor of the Tower.' },
+        { id: 'nov-4-cracker', day: 4, title: 'Trip To Cracker Barrel', time: '11:00 AM', location: 'Sign up in Lobby', host: 'Blue Palms Outings', notes: 'Please sign up in the lobby to reserve your seat.' },
+        { id: 'nov-4-events', day: 4, title: 'Current Events Group', time: '3:00 PM', location: 'Exercise Room (E)', host: 'Resident Discussion', notes: 'Lively conversation on the week’s news.' },
+        { id: 'nov-4-water', day: 4, title: 'Water Aerobics w/ Tony', time: '5:00 PM', location: 'Pool (P)', host: 'Led by Tony', notes: 'Low-impact pool workout.' },
+        { id: 'nov-5-communion', day: 5, title: 'Bible Study + Communion', time: '9:30 AM', location: 'Crystal Dining Room (CDR)', host: 'Pastoral Care', notes: 'Morning study and communion service.' },
+        { id: 'nov-5-publix', day: 5, title: 'Trip To Publix at Tampa Palms', time: '1:00 PM', location: 'Main Lobby Pickup', host: 'Blue Palms Transportation', notes: 'Afternoon grocery shuttle.' },
+        { id: 'nov-5-bingo', day: 5, title: 'BINGO', time: '2:00 PM', location: 'Crystal Dining Room (CDR)', host: 'Activities Team', notes: 'Thursday afternoon Bingo.' },
+        { id: 'nov-5-ralph', day: 5, title: 'Entertainment w/ Ralph', time: '2:00 PM', location: 'Skylight Dining Room (SDR)', host: 'Ralph', notes: 'Live music in the Skylight Dining Room.' },
+        { id: 'nov-5-jazz', day: 5, title: 'Autumn Beverage & Jazz Social', time: '3:00 PM', location: 'Crystal Dining Room (CDR)', host: 'Activities Team', notes: 'Seasonal drinks and smooth jazz.' },
+        { id: 'nov-6-walmart', day: 6, title: 'Trip To SuperWalmart & Aldi', time: '9:30 AM', location: 'Tower (T)', host: 'Blue Palms Transportation', notes: 'Morning shopping shuttle.' },
+        { id: 'nov-6-movie', day: 6, title: 'Friday Movie Matinee', time: '2:00 PM', location: 'Movie Room (M)', host: 'Movie Club', notes: 'Afternoon feature film with popcorn.' },
+        { id: 'nov-6-tea', day: 6, title: 'Friendsgiving Tea Party', time: '2:00 PM', location: 'Crystal Dining Room (CDR)', host: 'Hospitality Team', notes: 'Warm tea, pastries, and fellowship.' },
+        { id: 'nov-7-usf', day: 7, title: 'Trip to USF Publix & University Plaza', time: '9:00 AM', location: 'Main Lobby Pickup', host: 'Blue Palms Transportation', notes: 'Saturday morning shopping trip.' },
+        { id: 'nov-7-bingo', day: 7, title: 'Bingo w/ Easy Living', time: '1:30 PM', location: 'Crystal Dining Room (CDR)', host: 'Easy Living', notes: 'Weekend Bingo with prizes.' },
+        { id: 'nov-7-movie', day: 7, title: 'Saturday Movie Matinee', time: '2:00 PM', location: 'Movie Room (M)', host: 'Movie Club', notes: 'Weekend matinee screening.' },
+        { id: 'nov-8-vespers', day: 8, title: 'Vespers with Pastor Dave Haara', time: '5:00 PM', location: 'Chapel (CH)', host: 'Pastor Dave Haara', notes: 'Sunday evening vespers.' },
+        { id: 'nov-9-gratitude', day: 9, title: 'Gratitude Gathering', time: '3:00 PM', location: 'Courtyard / Bird Cage (C)', host: 'Community Fellowship', notes: 'Afternoon reflection in the Courtyard.' },
+        { id: 'nov-10-mens', day: 10, title: "Men's Group Meeting", time: '10:00 AM', location: 'Crystal Dining Room (CDR)', host: 'Resident Men’s Group', notes: 'Coffee and conversation.' },
+        { id: 'nov-10-band', day: 10, title: 'Blue Notes Big Band', time: '7:00 PM', location: 'Skylight Dining Room (SDR)', host: 'Blue Notes Big Band', notes: 'Evening big band performance.' },
+        { id: 'nov-11-mass', day: 11, title: 'Mass - Channel 16', time: '8:30 AM', location: 'Chapel (CH)', host: 'Chapel Broadcast', notes: 'Morning Mass in the Chapel or on Channel 16.' },
+        { id: 'nov-11-bible', day: 11, title: 'Bible Study w/ Pastor Dave', time: '10:30 AM', location: '6th Fl Tower (T)', host: 'Pastor Dave', notes: 'Weekly study on the 6th floor of the Tower.' },
+        { id: 'nov-11-carrabba', day: 11, title: "Trip To Carrabba's", time: '11:00 AM', location: 'Sign up in Lobby', host: 'Blue Palms Outings', notes: 'Sign up in the lobby for lunch outing.' },
+        { id: 'nov-11-ollie', day: 11, title: 'Ollie Class Conversational Art Therapy', time: '11:00 AM', location: 'Activity Room (A)', host: 'Ollie Class', notes: 'Creative expression and conversation.' },
+        { id: 'nov-11-vet', day: 11, title: 'Veterans Day Lunch', time: '11:00 AM', location: 'Crystal Dining Room (CDR)', host: 'Blue Palms Village', notes: 'Honoring our veterans. Sign up in lobby.' },
+        { id: 'nov-11-water', day: 11, title: 'Water Aerobics w/ Tony', time: '5:00 PM', location: 'Pool (P)', host: 'Led by Tony', notes: 'Low-impact pool workout.' },
+        { id: 'nov-12-paint', day: 12, title: 'Paint And Sip w/ Aiden', time: '3:00 PM', location: 'Crystal Dining Room (CDR)', host: 'Led by Aiden', notes: 'Guided painting with refreshments.' },
+        { id: 'nov-13-book', day: 13, title: 'Book Club', time: '10:00 AM', location: 'Oasis (O)', host: 'Resident Book Club', notes: 'Monthly book discussion in the Oasis.' },
+        { id: 'nov-14-worship', day: 14, title: 'Campus Wide Worship Event!!!', time: '10:00 AM', location: 'Courtyard / Bird Cage (C)', host: 'Blue Palms Community', notes: 'Special outdoor worship gathering.' },
+        { id: 'nov-14-crochet', day: 14, title: 'Crochet & Knitting Club', time: '2:00 PM', location: 'Activity Room (A)', host: 'Needlework Club', notes: 'Bring your current project or learn a stitch.' },
+        { id: 'nov-17-band', day: 17, title: 'Blue Notes Big Band', time: '7:00 PM', location: 'Skylight Dining Room (SDR)', host: 'Blue Notes Big Band', notes: 'Evening big band performance.' },
+        { id: 'nov-18-lib', day: 18, title: 'Library 2 Go', time: '10:00 AM', location: 'Tower (T)', host: 'Mobile Library', notes: 'Check out large-print books and audiobooks.' },
+        { id: 'nov-18-yuengling', day: 18, title: 'Trip To Yuengling Draft Haus & Kitchen', time: '11:00 AM', location: 'Sign up in Lobby', host: 'Blue Palms Outings', notes: 'Lunch outing — sign up in the lobby.' },
+        { id: 'nov-18-bee', day: 18, title: 'Bee Club', time: '2:00 PM', location: 'Crystal Dining Room (CDR)', host: 'Resident Bee Club', notes: 'Afternoon club gathering.' },
+        { id: 'nov-19-duo', day: 19, title: 'Just Us Duo', time: '2:00 PM', location: 'Skylight Dining Room (SDR)', host: 'Just Us Duo', notes: 'Live acoustic duo performance.' },
+        { id: 'nov-21-crabgrass', day: 21, title: 'Entertainment Crabgrass Cowboys', time: '2:00 PM', location: 'Crystal Dining Room (CDR)', host: 'Crabgrass Cowboys', notes: 'Live bluegrass & country entertainment.' },
+        { id: 'nov-23-cocoa', day: 23, title: 'Warm Company And Hot Drinks Social', time: '3:00 PM', location: 'Crystal Dining Room (CDR)', host: 'Hospitality Team', notes: 'Cozy afternoon drinks with neighbors.' },
+        { id: 'nov-24-happy', day: 24, title: 'Friendsgiving Happy Hour', time: '5:00 PM', location: 'Crystal Dining Room (CDR)', host: 'Hospitality Team', notes: 'Pre-Thanksgiving social hour.' },
+        { id: 'nov-25-cheddars', day: 25, title: 'Trip To Cheddars', time: '11:00 AM', location: 'Sign Up Sheet In Lobby', host: 'Blue Palms Outings', notes: 'Lunch outing — sign up in lobby.' },
+        { id: 'nov-26-mass', day: 26, title: 'Thanksgiving Mass - Channel 16', time: '10:00 AM', location: 'Chapel (CH)', host: 'Chapel Broadcast', notes: 'Thanksgiving Day Mass in the Chapel or on Channel 16.' },
+        { id: 'nov-26-bingo', day: 26, title: 'BINGO', time: '2:00 PM', location: 'Crystal Dining Room (CDR)', host: 'Activities Team', notes: 'Happy Thanksgiving! Afternoon Bingo.' },
+        { id: 'nov-28-crochet', day: 28, title: 'Crochet & Knitting Club', time: '2:00 PM', location: 'Activity Room (A)', host: 'Needlework Club', notes: 'Saturday afternoon needlework gathering.' },
+        { id: 'nov-30-bday', day: 30, title: 'Birthday Bash', time: '3:00 PM', location: 'Crystal Dining Room (CDR)', host: 'Blue Palms Community', notes: 'Celebrating all November birthdays with cake!' }
+      ];
+
+      let savedIds = ['nov-11-vet', 'nov-11-ollie', 'nov-26-mass'];
+      let manualActivities = [];
+      let selectedDay = 11;
+      let activeFilter = 'all';
+      let activeDetailId = null;
+
+      function loadFromPhone() {
+        try {
+          const rawSaved = localStorage.getItem(STORAGE_SAVED_KEY);
+          if (rawSaved) {
+            const parsed = JSON.parse(rawSaved);
+            if (Array.isArray(parsed)) savedIds = parsed;
+          }
+          const rawManual = localStorage.getItem(STORAGE_MANUAL_KEY);
+          if (rawManual) {
+            const parsedManual = JSON.parse(rawManual);
+            if (Array.isArray(parsedManual)) manualActivities = parsedManual;
+          }
+        } catch (e) {}
+      }
+
+      function saveToPhone() {
+        try {
+          localStorage.setItem(STORAGE_SAVED_KEY, JSON.stringify(savedIds));
+          localStorage.setItem(STORAGE_MANUAL_KEY, JSON.stringify(manualActivities));
+        } catch (e) {}
+      }
+
+      function getAllActivities() {
+        return BASE_ACTIVITIES.concat(manualActivities);
+      }
+
+      function getDayLabel(day) {
+        const date = new Date(2026, 10, day);
+        const weekday = date.toLocaleDateString('en-US', { weekday: 'long' });
+        return weekday + ', Nov ' + day;
+      }
+
+      function updateFilterChips() {
+        const allBtn = document.getElementById('filter-all-btn');
+        const savedCountLabel = document.getElementById('saved-count-label');
+        savedCountLabel.textContent = 'My Saved (' + savedIds.length + ')';
+
+        if (activeFilter === 'all') {
+          allBtn.setAttribute('aria-pressed', 'true');
+          allBtn.className = 'inline-flex items-center justify-center min-h-[44px] px-gutter-lg py-gutter-xs rounded-full bg-dark-primary text-dark-on-primary border-2 border-light-on-primary font-label text-label-md font-bold transition-colors duration-state-change ease-state-change';
+        }
+      }
+
+      function renderCalendarGrid() {
+        const grid = document.getElementById('calendar-grid');
+        grid.innerHTML = '';
+        const all = getAllActivities();
+
+        for (let day = 1; day <= 30; day++) {
+          const dayEvents = all.filter(function (ev) { return ev.day === day; });
+          const hasSaved = dayEvents.some(function (ev) { return savedIds.indexOf(ev.id) !== -1; });
+          const hasAny = dayEvents.length > 0;
+          const isSelected = day === selectedDay;
+
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.setAttribute('aria-label', getDayLabel(day) + (dayEvents.length ? ', ' + dayEvents.length + ' activities' : ', no activities'));
+          btn.setAttribute('aria-pressed', isSelected ? 'true' : 'false');
+
+          let btnClass = 'min-h-[48px] rounded-md flex flex-col items-center justify-center gap-gutter-xs transition-colors duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-dark-primary ';
+          if (isSelected) {
+            btnClass += 'bg-dark-primary text-dark-on-primary border-2 border-light-on-primary';
+          } else if (hasSaved) {
+            btnClass += 'bg-light-primary text-light-on-primary border-2 border-dark-primary hover:bg-light-primary-container';
+          } else {
+            btnClass += 'bg-dark-surface-container-low text-light-on-primary border-2 border-dark-outline-variant hover:border-dark-primary';
+          }
+          btn.className = btnClass;
+
+          const num = document.createElement('span');
+          num.className = 'font-label text-label-md font-bold tabular-nums';
+          num.setAttribute('data-design-text-token', 'label-md');
+          num.textContent = String(day);
+          btn.appendChild(num);
+
+          const dotRow = document.createElement('span');
+          dotRow.className = 'flex items-center gap-gutter-xs h-2';
+          dotRow.setAttribute('aria-hidden', 'true');
+
+          if (hasSaved) {
+            const dot = document.createElement('span');
+            dot.className = 'w-2 h-2 rounded-full ' + (isSelected ? 'bg-dark-on-primary' : 'bg-dark-primary');
+            dotRow.appendChild(dot);
+          } else if (hasAny) {
+            const dot = document.createElement('span');
+            dot.className = 'w-2 h-2 rounded-full ' + (isSelected ? 'bg-dark-on-primary' : 'bg-dark-secondary');
+            dotRow.appendChild(dot);
+          }
+          btn.appendChild(dotRow);
+
+          btn.addEventListener('click', function () {
+            selectedDay = day;
+            renderCalendarGrid();
+            renderAgenda();
+          });
+
+          grid.appendChild(btn);
+        }
+      }
+
+      function renderAgenda() {
+        const heading = document.getElementById('agenda-heading');
+        const countEl = document.getElementById('agenda-count');
+        const listEl = document.getElementById('activity-list');
+        const emptyEl = document.getElementById('empty-state');
+
+        heading.textContent = getDayLabel(selectedDay);
+
+        const all = getAllActivities().filter(function (ev) { return ev.day === selectedDay; });
+        const visible = activeFilter === 'saved'
+          ? all.filter(function (ev) { return savedIds.indexOf(ev.id) !== -1; })
+          : all;
+
+        countEl.textContent = visible.length + (visible.length === 1 ? ' activity' : ' activities');
+        listEl.innerHTML = '';
+
+        if (visible.length === 0) {
+          emptyEl.hidden = false;
+          emptyEl.querySelector('h3').textContent = 'No scheduled activities on this day';
+          emptyEl.querySelector('p').textContent = 'Tap another day above, or use Add Activity to post an event.';
+          document.getElementById('empty-show-all-btn').hidden = true;
+          return;
+        }
+
+        emptyEl.hidden = true;
+
+        visible.forEach(function (ev) {
+          const isSaved = savedIds.indexOf(ev.id) !== -1;
+
+          const card = document.createElement('article');
+          card.setAttribute('data-component-id', 'card-action');
+          card.setAttribute('data-component-type', 'card');
+          card.setAttribute('data-component-variant', 'action');
+          card.className = 'w-full rounded-lg p-gutter-lg flex flex-col gap-gutter-md border-2 transition-colors duration-state-change ease-state-change ' +
+            (isSaved
+              ? 'bg-dark-surface-container-lowest border-dark-primary'
+              : 'bg-dark-surface-container-lowest border-dark-outline');
+
+          const header = document.createElement('header');
+          header.className = 'flex flex-col gap-gutter-xs cursor-pointer';
+
+          const topRow = document.createElement('div');
+          topRow.className = 'flex items-start justify-between gap-gutter-sm';
+
+          const title = document.createElement('h3');
+          title.className = 'font-title text-title-lg font-bold text-light-on-primary text-balance';
+          title.setAttribute('data-design-text-token', 'title-lg');
+          title.textContent = ev.title;
+          topRow.appendChild(title);
+
+          const rightMeta = document.createElement('div');
+          rightMeta.className = 'flex items-center gap-gutter-xs shrink-0';
+
+          if (ev.isManual) {
+            const badge = document.createElement('span');
+            badge.setAttribute('data-component-id', 'chip-with-icon');
+            badge.setAttribute('data-component-type', 'chip');
+            badge.setAttribute('data-component-variant', 'with-icon');
+            badge.className = 'inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-dark-secondary text-dark-on-secondary border-2 border-light-on-primary font-label text-label-sm font-bold shrink-0';
+            badge.innerHTML = '<span class="material-symbols-outlined text-label-md" aria-hidden="true">edit_calendar</span><span data-design-text-token="label-sm">Added</span>';
+            rightMeta.appendChild(badge);
+          }
+
+          const infoBtn = document.createElement('button');
+          infoBtn.type = 'button';
+          infoBtn.setAttribute('aria-label', 'View details for ' + ev.title);
+          infoBtn.className = 'inline-flex items-center justify-center w-9 h-9 rounded-full bg-dark-surface-container-low text-dark-primary border-2 border-dark-outline hover:border-dark-primary';
+          infoBtn.innerHTML = '<span class="material-symbols-outlined text-title-md" aria-hidden="true">chevron_right</span>';
+          rightMeta.appendChild(infoBtn);
+
+          topRow.appendChild(rightMeta);
+          header.appendChild(topRow);
+
+          const meta = document.createElement('p');
+          meta.className = 'font-mono text-mono-md font-bold text-dark-primary tabular-nums';
+          meta.setAttribute('data-design-text-token', 'mono-md');
+          meta.textContent = ev.time + ' · ' + ev.location;
+          header.appendChild(meta);
+
+          card.appendChild(header);
+
+          if (ev.notes) {
+            const body = document.createElement('div');
+            body.className = 'cursor-pointer';
+            const p = document.createElement('p');
+            p.className = 'font-body text-body-md font-semibold text-dark-on-surface text-pretty';
+            p.setAttribute('data-design-text-token', 'body-md');
+            p.textContent = ev.notes;
+            body.appendChild(p);
+            body.addEventListener('click', function () {
+              openDetailsModal(ev);
+            });
+            card.appendChild(body);
+          }
+
+          header.addEventListener('click', function () {
+            openDetailsModal(ev);
+          });
+
+          const footer = document.createElement('footer');
+          const actionBtn = document.createElement('button');
+          actionBtn.type = 'button';
+
+          if (isSaved) {
+            actionBtn.setAttribute('data-component-id', 'button-secondary');
+            actionBtn.setAttribute('data-component-type', 'button');
+            actionBtn.setAttribute('data-component-variant', 'secondary');
+            actionBtn.className = 'w-full inline-flex items-center justify-center gap-gutter-sm min-h-[48px] px-gutter-lg py-gutter-sm rounded-md bg-light-primary text-light-on-primary border-2 border-dark-primary font-label text-label-lg font-bold transition-colors duration-state-change ease-state-change hover:bg-light-primary-container';
+            actionBtn.innerHTML = '<span class="material-symbols-outlined text-title-lg text-dark-primary" aria-hidden="true" style="font-variation-settings: \'FILL\' 1;">check_circle</span><span data-design-text-token="label-lg">Saved · Remove</span>';
+          } else {
+            actionBtn.setAttribute('data-component-id', 'button-primary');
+            actionBtn.setAttribute('data-component-type', 'button');
+            actionBtn.setAttribute('data-component-variant', 'primary');
+            actionBtn.className = 'w-full inline-flex items-center justify-center gap-gutter-sm min-h-[48px] px-gutter-lg py-gutter-sm rounded-md bg-dark-primary text-dark-on-primary border-2 border-light-on-primary font-label text-label-lg font-bold transition-colors duration-state-change ease-state-change hover:bg-light-on-primary hover:text-light-primary';
+            actionBtn.innerHTML = '<span class="material-symbols-outlined text-title-lg" aria-hidden="true">bookmark_add</span><span data-design-text-token="label-lg">Save to My Calendar</span>';
+          }
+
+          actionBtn.addEventListener('click', function (e) {
+            e.stopPropagation();
+            toggleSavedState(ev.id);
+          });
+
+          footer.appendChild(actionBtn);
+          card.appendChild(footer);
+          listEl.appendChild(card);
+        });
+      }
+
+      function toggleSavedState(id) {
+        const idx = savedIds.indexOf(id);
+        if (idx === -1) {
+          savedIds.push(id);
+        } else {
+          savedIds.splice(idx, 1);
+        }
+        saveToPhone();
+        updateFilterChips();
+        renderCalendarGrid();
+        renderAgenda();
+      }
+
+      const detailsModal = document.getElementById('activity-details-modal');
+      const detailsToggleBtn = document.getElementById('details-toggle-save-btn');
+      const detailsDeleteBtn = document.getElementById('details-delete-btn');
+
+      function updateDetailsSaveButton(id) {
+        const isSaved = savedIds.indexOf(id) !== -1;
+        if (isSaved) {
+          detailsToggleBtn.setAttribute('data-component-id', 'button-secondary');
+          detailsToggleBtn.setAttribute('data-component-variant', 'secondary');
+          detailsToggleBtn.className = 'w-full inline-flex items-center justify-center gap-gutter-sm min-h-[48px] px-gutter-lg py-gutter-sm rounded-md bg-light-primary text-light-on-primary border-2 border-dark-primary font-label text-label-lg font-bold transition-colors duration-state-change ease-state-change';
+          detailsToggleBtn.innerHTML = '<span class="material-symbols-outlined text-title-lg text-dark-primary" aria-hidden="true" style="font-variation-settings: \'FILL\' 1;">check_circle</span><span data-design-text-token="label-lg">Saved · Remove from My Calendar</span>';
+        } else {
+          detailsToggleBtn.setAttribute('data-component-id', 'button-primary');
+          detailsToggleBtn.setAttribute('data-component-variant', 'primary');
+          detailsToggleBtn.className = 'w-full inline-flex items-center justify-center gap-gutter-sm min-h-[48px] px-gutter-lg py-gutter-sm rounded-md bg-dark-primary text-dark-on-primary border-2 border-light-on-primary font-label text-label-lg font-bold transition-colors duration-state-change ease-state-change';
+          detailsToggleBtn.innerHTML = '<span class="material-symbols-outlined text-title-lg" aria-hidden="true">bookmark_add</span><span data-design-text-token="label-lg">Save to My Calendar</span>';
+        }
+      }
+
+      function openDetailsModal(ev) {
+        activeDetailId = ev.id;
+        document.getElementById('details-title').textContent = ev.title;
+        document.getElementById('details-datetime').textContent = getDayLabel(ev.day) + ' · ' + ev.time;
+        document.getElementById('details-location').textContent = ev.location;
+        document.getElementById('details-host').textContent = ev.host || 'Added manually on your phone';
+        document.getElementById('details-notes').textContent = ev.notes || 'No additional notes for this activity.';
+        document.getElementById('details-manual-badge').hidden = !ev.isManual;
+        detailsDeleteBtn.hidden = !ev.isManual;
+        updateDetailsSaveButton(ev.id);
+        detailsModal.hidden = false;
+        document.getElementById('close-details-btn').focus();
+      }
+
+      function closeDetailsModal() {
+        detailsModal.hidden = true;
+        activeDetailId = null;
+      }
+
+      document.getElementById('close-details-btn').addEventListener('click', closeDetailsModal);
+      detailsModal.addEventListener('click', function (e) {
+        if (e.target === detailsModal) closeDetailsModal();
+      });
+
+      detailsToggleBtn.addEventListener('click', function () {
+        if (!activeDetailId) return;
+        toggleSavedState(activeDetailId);
+        updateDetailsSaveButton(activeDetailId);
+      });
+
+      detailsDeleteBtn.addEventListener('click', function () {
+        if (!activeDetailId) return;
+        manualActivities = manualActivities.filter(function (ev) { return ev.id !== activeDetailId; });
+        savedIds = savedIds.filter(function (id) { return id !== activeDetailId; });
+        saveToPhone();
+        updateFilterChips();
+        renderCalendarGrid();
+        renderAgenda();
+        closeDetailsModal();
+      });
+
+      function populateDaySelect() {
+        const select = document.getElementById('input-day');
+        select.innerHTML = '';
+        for (let d = 1; d <= 30; d++) {
+          const opt = document.createElement('option');
+          opt.value = String(d);
+          opt.textContent = 'Nov ' + d;
+          if (d === selectedDay) opt.selected = true;
+          select.appendChild(opt);
+        }
+      }
+
+      document.getElementById('filter-all-btn').addEventListener('click', function () {
+        activeFilter = 'all';
+        updateFilterChips();
+        renderAgenda();
+      });
+
+      document.getElementById('empty-show-all-btn').addEventListener('click', function () {
+        activeFilter = 'all';
+        updateFilterChips();
+        renderAgenda();
+      });
+
+      const modal = document.getElementById('add-activity-modal');
+      function openModal() {
+        populateDaySelect();
+        modal.hidden = false;
+        document.getElementById('input-title').focus();
+      }
+      function closeModal() {
+        modal.hidden = true;
+      }
+
+      document.getElementById('open-add-modal-btn').addEventListener('click', openModal);
+      document.getElementById('close-modal-btn').addEventListener('click', closeModal);
+      document.getElementById('cancel-modal-btn').addEventListener('click', closeModal);
+
+      document.getElementById('add-activity-form').addEventListener('submit', function (e) {
+        e.preventDefault();
+        const title = document.getElementById('input-title').value.trim();
+        const day = parseInt(document.getElementById('input-day').value, 10) || selectedDay;
+        const time = document.getElementById('input-time').value.trim() || '3:30 PM';
+        const location = document.getElementById('input-location').value.trim() || 'Main Lobby';
+        const notes = document.getElementById('input-notes').value.trim();
+
+        if (!title) return;
+
+        const newId = 'manual-' + Date.now();
+        manualActivities.push({
+          id: newId,
+          day: day,
+          title: title,
+          time: time,
+          location: location,
+          host: 'Added manually on your phone',
+          notes: notes,
+          isManual: true
+        });
+        savedIds.push(newId);
+        selectedDay = day;
+
+        saveToPhone();
+        updateFilterChips();
+        renderCalendarGrid();
+        renderAgenda();
+
+        e.target.reset();
+        closeModal();
+      });
+
+      loadFromPhone();
+      updateFilterChips();
+      renderCalendarGrid();
+      renderAgenda();
+    })();
+  </script>
+
+
+</body></html>
